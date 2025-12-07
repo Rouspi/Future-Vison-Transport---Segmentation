@@ -1,0 +1,20 @@
+seed: 1337
+device: cuda
+experiment_name: segmentation_v1
+
+data:
+  train_images: data/train/images
+  train_masks:  data/train/masks
+  val_images:   data/val/images
+  val_masks:    data/val/masks
+  image_size:   [512, 512]
+
+model:
+  name: unet          # unet | deeplab | fpn
+  encoder: resnet34
+  num_classes: 7
+
+train:
+  epochs: 30
+  batch_size: 4
+  lr: 1e-4

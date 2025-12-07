@@ -1,0 +1,20 @@
+name: seg-starter
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+    - segmentation-models-pytorch
+    - albumentations
+    - opencv-python
+    - matplotlib
+    - numpy
+    - mlflow
+    - tqdm
+    - scikit-learn
+    - Pillow
+    - pyyaml
+    - typer

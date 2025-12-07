@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+*.pyc
+*.pyo
+.DS_Store
+
+# Envs
+.env
+.venv/
+venv/
+env/
+
+# Data / Models / Artifacts
+data/
+outputs/
+mlruns/
+*.pth
+*.pt
+
+# VS Code
+.vscode/

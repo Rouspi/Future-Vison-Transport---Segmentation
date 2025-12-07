@@ -1,0 +1,11 @@
+segmentation-models-pytorch
+albumentations
+opencv-python
+matplotlib
+numpy
+mlflow
+tqdm
+scikit-learn
+Pillow
+pyyaml
+typer

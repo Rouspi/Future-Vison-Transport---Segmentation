@@ -1,0 +1,7 @@
+name: segmentation-starter
+
+entry_points:
+  train:
+    parameters:
+      config: {type: string, default: "configs/train_config.yaml"}
+    command: "python -m src.train_cli --config {config}"
